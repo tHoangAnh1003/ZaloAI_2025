@@ -1,0 +1,6 @@
+ultralytics
+gdown
+opencv-python
+pyyaml
+tqdm
+matplotlib
